@@ -1,8 +1,8 @@
 cask "multiviewer" do
-  version "1.1.0"
-  sha256 arm:          "933faa95c3668d7f1c10999d90b9f44a462323ac89b61913fa779cef8197a319",
-         arm64_linux:  "cf2f105aab6758d4b8e5ad8d1d3584ee2d3dbfaf8c00828f4f0476c0d4c97030",
-         x86_64_linux: "8e0dd3ae0187c10a31dfa78f81c57b07c4327fc6f7020e916647a6c06766c742"
+  version "1.2.0"
+  sha256 arm:          "37020d9baddc0c5dfa820a8bf1e8ec9ed87e71122c6b77a39699ca109847cb41",
+         arm64_linux:  "feac3fd3eb54429b9de53904287cfcb8d9f972e2bc2b437dfcffc7324c3210c0",
+         x86_64_linux: "5c5a53a51ae2475f3a8b75c294fa08f088aa8f226c12ec3ad5c4542b28f63554"
 
   arch arm:   "arm64",
        intel: on_system_conditional(linux: "amd64")
